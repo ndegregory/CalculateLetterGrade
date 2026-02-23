@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CalculateLetterGrade", "CalculateLetterGrade\CalculateLetterGrade.csproj", "{3AD452B2-CF1F-4EB9-B8C8-1FB93B5EF82D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3AD452B2-CF1F-4EB9-B8C8-1FB93B5EF82D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AD452B2-CF1F-4EB9-B8C8-1FB93B5EF82D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AD452B2-CF1F-4EB9-B8C8-1FB93B5EF82D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AD452B2-CF1F-4EB9-B8C8-1FB93B5EF82D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {253FAACC-D2B8-411B-9A86-6CBE0AB52FB7}
+	EndGlobalSection
+EndGlobal
